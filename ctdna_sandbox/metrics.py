@@ -1,4 +1,4 @@
-"""Survival metrics: Harrell's C-index and the Kaplan-Meier estimator."""
+"""Survival metrics: Harrell's C-index, Kaplan-Meier estimator and log-rank test."""
 
 from __future__ import annotations
 
@@ -41,3 +41,24 @@ def kaplan_meier(time, event):
         times.append(float(t))
         surv.append(s)
     return np.array(times), np.array(surv)
+
+
+def logrank_pvalue(time, event, group) -> float:
+    """Two-group log-rank test p-value (chi-square, 1 d.o.f.)."""
+    from scipy.stats import chi2
+
+    time = np.asarray(time, dtype=float)
+    event = np.asarray(event, dtype=int)
+    group = np.asarray(group, dtype=int)
+    o_minus_e, var = 0.0, 0.0
+    for t in np.unique(time[event == 1]):
+        at_risk = time >= t
+        n = at_risk.sum()
+        n1 = (at_risk & (group == 1)).sum()
+        d = ((time == t) & (event == 1)).sum()
+        d1 = ((time == t) & (event == 1) & (group == 1)).sum()
+        o_minus_e += d1 - d * n1 / n
+        if n > 1:
+            var += d * (n1 / n) * (1 - n1 / n) * (n - d) / (n - 1)
+    stat = o_minus_e**2 / var
+    return float(chi2.sf(stat, 1))

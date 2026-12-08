@@ -1,0 +1,26 @@
+Landmark day 28: 175 episodes, 159 patients, 165 progressions; 28.6% had a >=30 % drop.
+Log-rank p (drop vs no drop): 1.71e-05; adjusted HR for NO 30 % drop (age, albumin, log NLR): 2.18 (95 % CI 1.51 to 3.14)
+
+Repeated patient-grouped CV C-index (mean over repeats):
+  clinical only: 0.483
+  clinical + baseline ctDNA: 0.576
+  clinical + ctDNA kinetics: 0.601
+
+Gain over clinical only, patient-bootstrap OOB (mean, 95 % interval):
+  clinical + baseline ctDNA: +0.081 (+0.013 to +0.154)
+  clinical + ctDNA kinetics: +0.109 (+0.031 to +0.196)
+
+Hazard ratios, kinetics model (unpenalized, all episodes):
+          feature  HR per unit  95% CI low  95% CI high  HR per SD
+              age        1.003       0.991        1.016      1.044
+          albumin        1.231       0.815        1.859      1.079
+          log_nlr        1.060       0.783        1.435      1.032
+          ct_base        1.378       1.164        1.632      1.438
+         ct_delta        1.945       1.374        2.755      1.443
+undetectable_last        1.716       0.467        6.299      1.084
+
+Landmark sensitivity:
+ landmark  episodes  patients  events  frac_drop30  cv_clinical only  cv_clinical + baseline ctDNA  cv_clinical + ctDNA kinetics  gain_clinical + baseline ctDNA  gain_clinical + baseline ctDNA_lo  gain_clinical + baseline ctDNA_hi  gain_clinical + ctDNA kinetics  gain_clinical + ctDNA kinetics_lo  gain_clinical + ctDNA kinetics_hi  n_boot_used
+     21.0       124       117     115        0.274             0.459                         0.577                         0.595                           0.091                              0.014                              0.180                           0.111                              0.009                              0.221          300
+     28.0       175       159     165        0.286             0.483                         0.576                         0.601                           0.081                              0.013                              0.154                           0.109                              0.031                              0.196          300
+     35.0       171       155     161        0.287             0.486                         0.576                         0.612                           0.083                              0.019                              0.151                           0.124                              0.041                              0.220          300

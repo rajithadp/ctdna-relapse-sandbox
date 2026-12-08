@@ -2,5 +2,6 @@ numpy
 pandas
 scipy
 matplotlib
+openpyxl
 tabulate
 pytest

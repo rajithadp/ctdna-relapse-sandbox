@@ -1,0 +1,61 @@
+repeat,model,cindex
+0,clinical only,0.465651077153528
+0,clinical + baseline ctDNA,0.5734923794693834
+0,clinical + ctDNA kinetics,0.5918710548270646
+1,clinical only,0.46348283296093007
+1,clinical + baseline ctDNA,0.5704969320764459
+1,clinical + ctDNA kinetics,0.5948832429961289
+2,clinical only,0.5057856193249405
+2,clinical + baseline ctDNA,0.5792306742818392
+2,clinical + ctDNA kinetics,0.6097358268517195
+3,clinical only,0.4668935716356247
+3,clinical + baseline ctDNA,0.5712764095717311
+3,clinical + ctDNA kinetics,0.6031490337975699
+4,clinical only,0.5183067201032802
+4,clinical + baseline ctDNA,0.5979091533319875
+4,clinical + ctDNA kinetics,0.6113627208008762
+5,clinical only,0.4842375777556483
+5,clinical + baseline ctDNA,0.5794963705812466
+5,clinical + ctDNA kinetics,0.6039302108897148
+6,clinical only,0.4742646354058822
+6,clinical + baseline ctDNA,0.5675709256307553
+6,clinical + ctDNA kinetics,0.6057693868834123
+7,clinical only,0.4577457352005797
+7,clinical + baseline ctDNA,0.5593670090631273
+7,clinical + ctDNA kinetics,0.6037137129855279
+8,clinical only,0.5206396154509486
+8,clinical + baseline ctDNA,0.6015493511987666
+8,clinical + ctDNA kinetics,0.6045694325383086
+9,clinical only,0.4771957885315711
+9,clinical + baseline ctDNA,0.5787130876453137
+9,clinical + ctDNA kinetics,0.5873783107262899
+10,clinical only,0.4993448152088053
+10,clinical + baseline ctDNA,0.5999651640544849
+10,clinical + ctDNA kinetics,0.6084338800142081
+11,clinical only,0.42794548367616325
+11,clinical + baseline ctDNA,0.5573536840793908
+11,clinical + ctDNA kinetics,0.5923186712375855
+12,clinical only,0.47620367526789414
+12,clinical + baseline ctDNA,0.5847584233008324
+12,clinical + ctDNA kinetics,0.6086672607876479
+13,clinical only,0.46000945909312063
+13,clinical + baseline ctDNA,0.5581177704819293
+13,clinical + ctDNA kinetics,0.5852533186453066
+14,clinical only,0.4692874233252132
+14,clinical + baseline ctDNA,0.5508243968975148
+14,clinical + ctDNA kinetics,0.5962942778411595
+15,clinical only,0.45646176183765624
+15,clinical + baseline ctDNA,0.5351901266843322
+15,clinical + ctDNA kinetics,0.5688635464366605
+16,clinical only,0.48459598146040517
+16,clinical + baseline ctDNA,0.5935884849908192
+16,clinical + ctDNA kinetics,0.6093811765148284
+17,clinical only,0.5219723018912734
+17,clinical + baseline ctDNA,0.5945241704530633
+17,clinical + ctDNA kinetics,0.6177205173180429
+18,clinical only,0.5524610025718568
+18,clinical + baseline ctDNA,0.5880659244855669
+18,clinical + ctDNA kinetics,0.6191068772265998
+19,clinical only,0.47857990236531495
+19,clinical + baseline ctDNA,0.5771478226355112
+19,clinical + ctDNA kinetics,0.604204201971354
